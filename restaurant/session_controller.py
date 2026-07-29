@@ -9,8 +9,7 @@ class SessionController:
         self.busy = True
         try:
             persist()
-            return True
         except RuntimeError:
             return False
-        finally:
-            self.busy = False
+        self.busy = False
+        return True

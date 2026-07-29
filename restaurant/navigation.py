@@ -8,10 +8,10 @@ class Destination(str, Enum):
 
 
 def visible_marker(destination: Destination, selected_marker: str | None) -> str | None:
-    if destination == Destination.MENU:
+    if destination == Destination.ORDER:
         return None
     return selected_marker
 
 
 def should_load_subcategories(destination: Destination) -> bool:
-    return destination == Destination.CATEGORY
+    return destination != Destination.MENU

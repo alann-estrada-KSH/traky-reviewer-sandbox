@@ -1,1 +1,1 @@
-// Synthetic generated asset, version 1.
+// Synthetic generated asset, version 2.

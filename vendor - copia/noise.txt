@@ -1,1 +1,1 @@
-Synthetic copied dependency. This path must not reach review context or runner archives.
+Synthetic copied dependency changed in the PR. It must remain excluded everywhere.
